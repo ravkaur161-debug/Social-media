@@ -1,6 +1,6 @@
 # 🌐 Social Media Database System
 
-**Author:** Vandana Tanwar  
+**Author:** Ravneet Kaur
 **Project Type:** DBMS / Oracle SQL  
 **Date Generated:** 2025-10-29
 
